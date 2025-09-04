@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WHISPERS BY KAY | Handcrafted Luxury Perfumes</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    rel="stylesheet"
+  />
+  <style>
+    .gradient-bg {
+      background: linear-gradient(135deg, #f3e5f5 0%, #e8f5e8 50%, #e3f2fd 100%);
+    }
+    .perfume-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .perfume-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+        0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    }
+    .hero-pattern {
+      background-image: radial-gradient(
+        circle at 1px 1px,
+        rgba(0, 0, 0, 0.1) 1px,
+        transparent 0
+      );
+      background-size: 20px 20px;
+    }
+    .whatsapp-btn {
+      background: #25d366;
+      transition: all 0.3s ease;
+    }
+    .whatsapp-btn:hover {
+      background: #128c7e;
+      transform: scale(1.05);
+    }
+    .handcrafted-badge {
+      background: linear-gradient(135deg, #8b5cf6 0%, #ec4899 100%);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-white">
+  <!-- Navigation -->
+  <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="flex justify-between items-center py-4">
+        <div class="flex items-center">
+          <span class="text-2xl font-serif text-purple-800 font-bold"
+            >WHISPERS BY KAY</span
+          >
+        </div>
+
+        <div class="hidden md:flex items-center space-x-8">
+          <a
+            href="#home"
+            class="text-gray-700 hover:text-purple-600 transition-colors"
+            >Home</a
+          >
+          <a
+            href="#collection"
+            class="text-gray-700 hover:text-purple-600 transition-colors"
+            >Collection</a
+          >
+          <a
+            href="#about"
+            class="text-gray-700 hover:text-purple-600 transition-colors"
+            >About Kauthar</a
+          >
+          <a
+            href="#contact"
+            class="text-gray-700 hover:text-purple-600 transition-colors"
+            >Contact</a
+          >
+        </div>
+
+        <div class="flex items-center space-x-4">
+          <a
+            href="https://wa.me/254723211043?text=Hello%20Kauthar!%20I'm%20interested%20in%20Whispers%20By%20Kay%20perfumes"
+            class="whatsapp-btn text-white px-4 py-2 rounded-lg flex items-center space-x-2"
+            ><i class="fab fa-whatsapp"></i>
+            <span>Chat with Kauthar</span></a
+          >
+          <button class="md:hidden p-2 text-gray-700">
+            <i class="fas fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="pt-20 gradient-bg hero-pattern">
+    <div class="max-w-7xl mx-auto px-4 py-20">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <div
+            class="handcrafted-badge text-white px-4 py-2 rounded-full text-sm font-semibold inline-block mb-4"
+          >
+            <i class="fas fa-hand-sparkles mr-2"></i>Handcrafted with Love
+          </div>
+          <h1
+            class="text-5xl md:text-6xl font-serif font-bold text-gray-800 mb-6"
+          >
+            Scents Crafted by Kauthar
+          </h1>
+          <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+            Each perfume is personally handcrafted by Kauthar, blending
+            artistry with nature's finest essences to create scents that whisper
+            to your soul.
+          </p>
+          <div class="flex space-x-4">
+            <a
+              href="#collection"
+              class="bg-purple-600 text-white px-8 py-3 rounded-lg hover:bg-purple-700 transition-colors font-semibold"
+              >Explore Scents</a
+            >
+            <a
+              href="#contact"
+              class="border border-purple-600 text-purple-600 px-8 py-3 rounded-lg hover:bg-purple-50 transition-colors font-semibold"
+              >Connect with Kauthar</a
+            >
+          </div>
+        </div>
+        <div class="relative">
+          <img
+            src="c:\Users\HP\Downloads\Instagram_files\504202726_17842807752508769_1623688352054258481_n(1).jpg"
+            alt="Artisan perfumer Kauthar carefully crafting perfume in a sunlit studio with glass bottles, essential oils, and natural ingredients arranged on a wooden workbench"
+            class="rounded-lg shadow-2xl transform rotate-2"
+          />
+          <div
+            class="absolute -inset-4 bg-gradient-to-r from-purple-100 to-pink-100 rounded-lg -z-10 transform -rotate-1"
+          ></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collection Section -->
+  <section id="collection" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-serif font-bold text-gray-800 mb-4">
+          The Signature Collection
+        </h2>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+          Discover the unique scents personally crafted by Kauthar. Each
+          fragrance tells a story of artistry and passion.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Scent 1 -->
+        <div class="perfume-card bg-white rounded-xl p-6 shadow-lg">
+          <div class="relative">
+            <img
+              src="https://placehold.co/400x500"
+              alt="Elegant amber glass perfume bottle with gold floral details, sitting on a marble surface surrounded by night-blooming jasmine flowers and vanilla pods"
+              class="w-full h-64 object-cover rounded-lg mb-4"
+            />
+            <div
+              class="absolute top-2 right-2 handcrafted-badge text-white px-3 py-1 rounded-full text-xs"
+            >
+              Handcrafted
+            </div>
+          </div>
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">Midnight Bloom</h3>
+          <p class="text-gray-600 mb-4">
+            A sensual symphony of night-blooming jasmine, rich vanilla, and warm
+            sandalwood – perfect for evening elegance.
+          </p>
+          <a
+            href="#contact"
+            class="w-full bg-purple-600 text-white px-4 py-3 rounded-lg hover:bg-purple-700 transition-colors font-semibold text-center block"
+            >Inquire About This Scent</a
+          >
+        </div>
+
+        <!-- Scent 2 -->
+        <div class="perfume-card bg-white rounded-xl p-6 shadow-lg">
+          <div class="relative">
+            <img
+              src="https://placehold.co/400x500"
+              alt="Clear crystal perfume bottle with minimalist silver design, displayed among fresh citrus fruits, bergamot, and green tea leaves in natural morning light"
+              class="w-full h-64 object-cover rounded-lg mb-4"
+            />
+            <div
+              class="absolute top-2 right-2 handcrafted-badge text-white px-3 py-1 rounded-full text-xs"
+            >
+              Handcrafted
+            </div>
+          </div>
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">Citrus Dawn</h3>
+          <p class="text-gray-600 mb-4">
+            Awaken your senses with this vibrant blend of sun-kissed bergamot,
+            zesty lemon, and refreshing green tea notes.
+          </p>
+          <a
+            href="#contact"
+            class="w-full bg-purple-600 text-white px-4 py-3 rounded-lg hover:bg-purple-700 transition-colors font-semibold text-center block"
+            >Inquire About This Scent</a
+          >
+        </div>
+
+        <!-- Scent 3 -->
+        <div class="perfume-card bg-white rounded-xl p-6 shadow-lg">
+          <div class="relative">
+            <img
+              src="https://placehold.co/400x500"
+              alt="Vintage-inspired glass perfume bottle with intricate rose etching, nestled among fresh damask roses and peony petals on velvet fabric"
+              class="w-full h-64 object-cover rounded-lg mb-4"
+            />
+            <div
+              class="absolute top-2 right-2 handcrafted-badge text-white px-3 py-1 rounded-full text-xs"
+            >
+              Handcrafted
+            </div>
+          </div>
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">Velvet Rose</h3>
+          <p class="text-gray-600 mb-4">
+            Romantic and timeless, featuring the finest damask rose, delicate
+            peony, and soft musk for a truly luxurious experience.
+          </p>
+          <a
+            href="#contact"
+            class="w-full bg-purple-600 text-white px-4 py-3 rounded-lg hover:bg-purple-700 transition-colors font-semibold text-center block"
+            >Inquire About This Scent</a
+          >
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <img
+            src="https://placehold.co/600x400"
+            alt="Portrait of perfumer Kauthar smiling warmly, surrounded by her perfume-making tools and natural ingredients in her creative studio workspace"
+            class="rounded-lg shadow-lg"
+          />
+        </div>
+        <div>
+          <h2 class="text-4xl font-serif font-bold text-gray-800 mb-6">
+            Meet Kauthar, The Artisan Behind Whispers By Kay
+          </h2>
+          <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+            Kauthar is the passionate perfumer who personally handcrafts every
+            bottle at Whispers By Kay. With a deep love for authentic,
+            meaningful fragrances, she blends the finest natural ingredients to
+            create scents that tell your unique story.
+          </p>
+          <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+            Each perfume is made in small batches with meticulous attention to
+            detail, ensuring a luxurious and personal fragrance experience.
+          </p>
+          <div class="grid grid-cols-2 gap-6">
+            <div>
+              <div class="flex items-center mb-2">
+                <div
+                  class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-3"
+                >
+                  <i class="fas fa-hand-sparkles text-purple-600"></i>
+                </div>
+                <span class="font-semibold">Handcrafted by Kauthar</span>
+              </div>
+              <p class="text-sm text-gray-600">Personal care in every bottle</p>
+            </div>
+            <div>
+              <div class="flex items-center mb-2">
+                <div
+                  class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-3"
+                >
+                  <i class="fas fa-leaf text-purple-600"></i>
+                </div>
+                <span class="font-semibold">Natural Ingredients</span>
+              </div>
+              <p class="text-sm text-gray-600">Sustainably sourced and pure</p>
+            </div>
+            <div>
+              <div class="flex items-center mb-2">
+                <div
+                  class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-3"
+                >
+                  <i class="fas fa-heart text-purple-600"></i>
+                </div>
+                <span class="font-semibold">Made with Love</span>
+              </div>
+              <p class="text-sm text-gray-600">Passion in every creation</p>
+            </div>
+            <div>
+              <div class="flex items-center mb-2">
+                <div
+                  class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-3"
+                >
+                  <i class="fas fa-star text-purple-600"></i>
+                </div>
+                <span class="font-semibold">Unique Blends</span>
+              </div>
+              <p class="text-sm text-gray-600">Exclusive signature scents</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How to Order Section -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-serif font-bold text-gray-800 mb-4">
+          How to Order Your Signature Scent
+        </h2>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+          Orders are handled personally by Kauthar to ensure a perfect,
+          personalized fragrance experience.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 mb-16">
+        <div class="text-center p-6">
+          <div
+            class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4"
+          >
+            <i class="fas fa-comments text-purple-600 text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-4">1. Connect with Kauthar</h3>
+          <p class="text-gray-600">
+            Reach out via WhatsApp, call, or email to discuss your scent
+            preferences.
+          </p>
+        </div>
+
+        <div class="text-center p-6">
+          <div
+            class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4"
+          >
+            <i class="fas fa-lightbulb text-purple-600 text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-4">2. Personal Consultation</h3>
+          <p class="text-gray-600">
+            Kauthar will guide you through scent options and help you find your
+            perfect match.
+          </p>
+        </div>
+
+        <div class="text-center p-6">
+          <div
+            class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4"
+          >
+            <i class="fas fa-truck text-purple-600 text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-4">3. Receive Your Scent</h3>
+          <p class="text-gray-600">
+            Your handcrafted perfume will be carefully packaged and delivered to
+            you.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-purple-50 rounded-xl p-8 text-center">
+        <h3 class="text-2xl font-semibold text-purple-800 mb-4">
+          Ready to Discover Your Signature Scent?
+        </h3>
+        <p class="text-gray-700 mb-6">
+          Connect directly with Kauthar for a personalized fragrance
+          consultation.
+        </p>
+        <div
+          class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4"
+        >
+          <a
+            href="https://wa.me/254723211043?text=Hello%20Kauthar!%20I'd%20like%20to%20learn%20more%20about%20Whispers%20By%20Kay%20perfumes"
+            class="whatsapp-btn text-white px-6 py-3 rounded-lg flex items-center justify-center space-x-2"
+            ><i class="fab fa-whatsapp text-xl"></i>
+            <span>Chat on WhatsApp</span></a
+          >
+          <a
+            href="tel:+254712345678"
+            class="bg-purple-600 text-white px-6 py-3 rounded-lg hover:bg-purple-700 transition-colors flex items-center justify-center space-x-2"
+            ><i class="fas fa-phone"></i>
+            <span>Call Kauthar</span></a
+          >
+          <a
+            href="mailto:abdih7628@gmail.com"
+            class="border border-purple-600 text-purple-600 px-6 py-3 rounded-lg hover:bg-purple-50 transition-colors flex items-center justify-center space-x-2"
+            ><i class="fas fa-envelope"></i>
+            <span>Email</span></a
+          >
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-serif font-bold text-gray-
